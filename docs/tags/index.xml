@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on জলবায়ু পরিবর্তন ও তার প্রভাব</title>
-		<link>https://example.org/tags/</link>
+		<link>https://wbclimatechange.github.io/tags/</link>
 		<description>Recent content in Tags on জলবায়ু পরিবর্তন ও তার প্রভাব</description>
 		<generator>Hugo</generator>
 		<language>bn-IN</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wbclimatechange.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

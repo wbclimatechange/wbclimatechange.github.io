@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="{{ .Page.Language.Lang }}">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ .Permalink }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{ partial "goatcounter.html" . }}
+    <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+  </head>
+</html>

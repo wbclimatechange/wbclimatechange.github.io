@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>কোর্সের সূচি on জলবায়ু পরিবর্তন ও তার প্রভাব</title>
-		<link>https://example.org/course/</link>
+		<link>https://wbclimatechange.github.io/course/</link>
 		<description>Recent content in কোর্সের সূচি on জলবায়ু পরিবর্তন ও তার প্রভাব</description>
 		<generator>Hugo</generator>
 		<language>bn-IN</language>
@@ -10,26 +10,26 @@
 		
 		
 		
-			<atom:link href="https://example.org/course/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wbclimatechange.github.io/course/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>প্রাক্‌-পরীক্ষা</title>
-				<link>https://example.org/course/pre-test/</link>
+				<link>https://wbclimatechange.github.io/course/pre-test/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/course/pre-test/</guid>
+				<guid>https://wbclimatechange.github.io/course/pre-test/</guid>
 				<description>কোর্স শুরুর আগে ১০টি প্রশ্নের উত্তর দাও।</description>
 			</item>
 			<item>
 				<title>অ্যাসাইনমেন্ট হ্যান্ডআউট</title>
-				<link>https://example.org/course/assignment-handout/</link>
+				<link>https://wbclimatechange.github.io/course/assignment-handout/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/course/assignment-handout/</guid>
+				<guid>https://wbclimatechange.github.io/course/assignment-handout/</guid>
 				<description>নিচের পিডিএফ-এ অ্যাসাইনমেন্ট কার্যক্রম সংক্রান্ত নির্দেশাবলি পড়ুন।</description>
 			</item>
 			<item>
 				<title>কোর্স-শেষের পরীক্ষা</title>
-				<link>https://example.org/course/post-test/</link>
+				<link>https://wbclimatechange.github.io/course/post-test/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/course/post-test/</guid>
+				<guid>https://wbclimatechange.github.io/course/post-test/</guid>
 				<description>কোর্স শেষে ১৫টি প্রশ্নের উত্তর দাও।</description>
 			</item>
 	</channel>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>ভূমিকা on জলবায়ু পরিবর্তন ও তার প্রভাব</title>
-		<link>https://example.org/course/module-01/</link>
+		<link>https://wbclimatechange.github.io/course/module-01/</link>
 		<description>Recent content in ভূমিকা on জলবায়ু পরিবর্তন ও তার প্রভাব</description>
 		<generator>Hugo</generator>
 		<language>bn-IN</language>
@@ -10,12 +10,12 @@
 		
 		
 		
-			<atom:link href="https://example.org/course/module-01/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://wbclimatechange.github.io/course/module-01/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>জলবায়ু পরিবর্তন এবং আমাদের দৈনন্দিন জীবন</title>
-				<link>https://example.org/course/module-01/video-01/</link>
+				<link>https://wbclimatechange.github.io/course/module-01/video-01/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/course/module-01/video-01/</guid>
+				<guid>https://wbclimatechange.github.io/course/module-01/video-01/</guid>
 				<description>&lt;p&gt;আপনি কি লক্ষ্য করেছেন যে বেগুন বা চালের মতো জিনিসের দাম বেড়ে যাচ্ছে, অথবা ইদানীং আবহাওয়াকে কেমন অনিশ্চিত মনে হচ্ছে? এই ভিডিওতে আমরা দেখব, অতিরিক্ত গরম বা হঠাৎ বৃষ্টির মতো আবহাওয়ার পরিবর্তিত ধরন কীভাবে আমাদের ফসল এবং খাদ্য সরবরাহকে প্রভাবিত করছে। জলবায়ু পরিবর্তন কীভাবে আপনার দুপুরের খাবার থেকে শুরু করে আপনার স্বাস্থ্য, জল এবং শিক্ষা – সবকিছুর ওপর প্রভাব ফেলছে তা জেনে নিতে প্রস্তুত হন!&lt;/p&gt;</description>
 			</item>
 	</channel>

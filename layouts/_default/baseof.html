@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+  <head>
+    <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
+    {{ hugo.Generator }}
+    <link rel="stylesheet" href="{{ "/css/course.css" | relURL }}">
+    <link rel="shortcut icon" href="{{ "/favicon.ico" | relURL }}" type="image/x-icon" />
+    {{ if or .Params.math .Site.Params.math }}
+      {{ partial "math.html" . }}
+    {{ end }}
+
+    <meta property="og:title" content="{{ .Site.Title }}">
+    <meta property="og:site_name" content="{{ .Site.Title }}">
+    <meta property="og:url" content="{{ .Site.BaseURL }}">
+    <meta property="og:description" content="{{ i18n "heroSubtitle" }}">
+    <meta property="og:type" content="website">
+    {{/* TODO: add a social share image to static/ and reference it here */}}
+    <meta property="og:image" content="{{ "sed-square.png" | absURL }}">
+
+    {{/* TODO: add an analytics snippet (e.g. GoatCounter) once the site URL is decided */}}
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">{{ i18n "skipToContent" }}</a>
+    {{ partial "navigation.html" . }}
+
+    <main class="main" id="main-content">
+      {{ block "main" . }}{{ end }}
+    </main>
+
+    {{ partial "footer.html" . }}
+  </body>
+</html>

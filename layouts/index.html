@@ -1,0 +1,19 @@
+{{ define "main" }}
+
+<section class="hero">
+  <img class="logo" alt="WB Govt Logo" src="{{ "/Ashok_Stambh_Logo.png" | relURL }}" />
+  <h1>{{ i18n "heroTitle" }}</h1>
+  <p class="subtitle">{{ i18n "heroSubtitle" }}</p>
+  <p class="intro">{{ i18n "heroIntro" }}</p>
+</section>
+
+<div class="content-wrap">
+  {{ with site.GetPage "/course" }}{{ partial "course-cards.html" . }}{{ end }}
+</div>
+
+<section class="home">
+  <img class="logo" alt="SED UNICEF logos" src="{{ "/unicef sed combined logo.png" | relURL }}" />
+  <p class="text">{{ i18n "homeAttribution" }}</p>
+</section>
+
+{{ end }}

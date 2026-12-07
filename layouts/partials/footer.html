@@ -1,0 +1,21 @@
+<footer class="site-footer">
+  <nav class="footer-modules" aria-label="{{ i18n "modules" }}">
+    <h3 class="footer-modules-heading">{{ i18n "modules" }}</h3>
+    <div class="footer-modules-links">
+      {{ with site.GetPage "/course" }}
+        {{ range .Sections.ByWeight }}
+          <a href="{{ .RelPermalink }}">মডিউল {{ .Weight }} · {{ .Title }}</a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </nav>
+
+  <hr style="max-width: 30%; margin-left: auto; margin-right: auto;"/>
+
+  <div class="content-wrap">
+    &copy; {{ now.Format "2006" }} {{ i18n "heroTitle" }}
+  </div>
+  <div class="content-wrap">
+    {{ i18n "footerAttribution" }}
+  </div>
+</footer>

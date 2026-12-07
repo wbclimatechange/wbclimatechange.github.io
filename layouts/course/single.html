@@ -1,0 +1,25 @@
+{{ define "main" }}
+<div class="content-wrap">
+  {{ partial "breadcrumb.html" . }}
+  {{ $total := len .Parent.RegularPages }}
+  <div class="progress-bar" role="progressbar" aria-label="ভিডিও" aria-valuenow="{{ .Weight }}" aria-valuemin="0" aria-valuemax="{{ $total }}">
+    <div class="progress-fill" style="width: {{ mul (div (float .Weight) (float $total)) 100 }}%"></div>
+  </div>
+  <p>মডিউল {{ .Parent.Weight }} · ভিডিও {{ .Weight }} · {{ .Params.duration }}</p>
+  <h1>{{ .Title }}</h1>
+  {{ $id := (urls.Parse .Params.youtube).Query.Get "v" }}
+  {{ if findRE "^[A-Za-z0-9_-]{11}$" $id }}
+    <div class="video-container">
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="{{ .Title }}" allowfullscreen></iframe>
+    </div>
+  {{ end }}
+  <p><a href="{{ .Params.youtube }}">ইউটিউবে ভিডিওটি দেখো</a></p>
+  <div class="lesson-content">{{ .Content }}</div>
+  <details lang="en">
+    <summary>English title and description</summary>
+    <h2>{{ .Params.englishTitle }}</h2>
+    <p>{{ .Params.englishDescription }}</p>
+  </details>
+  {{ partial "prev-next.html" . }}
+</div>
+{{ end }}

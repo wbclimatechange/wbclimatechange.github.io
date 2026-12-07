@@ -1,0 +1,54 @@
+{{ $parent := .Parent }}
+{{ if $parent }}
+  {{ $siblings := $parent.Pages.ByWeight }}
+  {{ $currentIndex := -1 }}
+  {{ range $i, $p := $siblings }}
+    {{ if eq $p.RelPermalink $.RelPermalink }}
+      {{ $currentIndex = $i }}
+    {{ end }}
+  {{ end }}
+
+  {{ $prev := false }}
+  {{ $next := false }}
+  {{ if gt $currentIndex 0 }}
+    {{ $prev = index $siblings (sub $currentIndex 1) }}
+  {{ end }}
+  {{ if lt $currentIndex (sub (len $siblings) 1) }}
+    {{ $next = index $siblings (add $currentIndex 1) }}
+  {{ end }}
+
+  {{ $crossModule := false }}
+  {{ if and (not $next) .Params.youtube }}
+    {{ $next = site.GetPage "/course/post-test" }}
+    {{ range $parent.Parent.Sections.ByWeight }}
+      {{ if and (gt .Weight $parent.Weight) (not $crossModule) }}
+        {{ with first 1 (where .RegularPages.ByWeight "Params.youtube" "!=" nil) }}
+          {{ $next = index . 0 }}
+          {{ $crossModule = true }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
+  {{ if or $prev $next }}
+  <nav class="prev-next" aria-label="ভিডিও নেভিগেশন">
+    {{ if $prev }}
+      <a href="{{ $prev.RelPermalink }}" class="prev">
+        <span class="nav-label">{{ i18n "previous" }}</span>
+        <span class="nav-title">{{ $currentIndex }}. {{ $prev.Title }}</span>
+      </a>
+    {{ else }}
+      <div class="placeholder"></div>
+    {{ end }}
+
+    {{ if $next }}
+      <a href="{{ $next.RelPermalink }}" class="next">
+        <span class="nav-label">{{ i18n "next" }}</span>
+        <span class="nav-title">{{ if $crossModule }}মডিউল {{ $next.Parent.Weight }} · {{ end }}{{ if $next.Params.youtube }}ভিডিও {{ $next.Weight }} · {{ end }}{{ $next.Title }}</span>
+      </a>
+    {{ else }}
+      <div class="placeholder"></div>
+    {{ end }}
+  </nav>
+  {{ end }}
+{{ end }}

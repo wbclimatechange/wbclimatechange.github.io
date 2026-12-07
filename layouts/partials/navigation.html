@@ -1,0 +1,16 @@
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="nav-brand" href="{{ "/" | relURL }}">{{ i18n "heroTitle" }}</a>
+
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-toggle" aria-haspopup="true">{{ i18n "modules" }}</button>
+      <div class="nav-dropdown-menu" role="menu">
+      {{ with site.GetPage "/course" }}
+        {{ range .Sections.ByWeight }}
+          <a href="{{ .RelPermalink }}" role="menuitem"{{ if or (eq $ .) (.IsAncestor $) }} class="active"{{ end }}>মডিউল {{ .Weight }} · {{ .Title }}</a>
+        {{ end }}
+      {{ end }}
+      </div>
+    </div>
+  </div>
+</nav>

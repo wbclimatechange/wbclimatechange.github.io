@@ -1,0 +1,15 @@
+<nav class="navigation">
+	{{ if not .IsHome }}
+		<a href="{{ "/" | relURL }}"> <span class="arrow">←</span>{{ with .Site.Params.home }}{{ . }}{{ else }}{{ i18n "home" }}{{ end }}</a>
+	{{ end }}
+	<div class="dropdown">
+		<button class="dropbtn">{{ i18n "courses" }}</button>
+		<div class="dropdown-content">
+			<a href="{{ "/course/understanding-climate-change" | relURL }}">{{ i18n "understandingClimateChange" }}</a>
+			<a href="{{ "/course/causes-of-climate-change" | relURL }}">{{ i18n "causesOfClimateChange" }}</a>
+			<a href="{{ "/course/climate-impacts-in-west-bengal" | relURL }}">{{ i18n "climateImpactsWestBengal" }}</a>
+			<a href="{{ "/course/health-and-livelihoods" | relURL }}">{{ i18n "healthAndLivelihoods" }}</a>
+			<a href="{{ "/course/taking-climate-action" | relURL }}">{{ i18n "takingClimateAction" }}</a>
+		</div>
+	</div>
+</nav>

@@ -1,0 +1,18 @@
+<div class="modules-grid">
+  {{ range .Pages.ByWeight }}
+    <a class="module-card" href="{{ .RelPermalink }}">
+      {{ if .IsSection }}
+        <span class="module-number">মডিউল {{ .Weight }}</span>
+      {{ else }}
+        {{ with .Params.cardLabel }}<span class="module-number" lang="en">{{ . }}</span>{{ end }}
+      {{ end }}
+      <h2>{{ .Title }}</h2>
+      {{ if .IsSection }}
+        {{ with .Params.englishTitle }}<p class="module-desc" lang="en">{{ . }}</p>{{ end }}
+        <span class="module-meta">{{ len .RegularPages }}টি ভিডিও</span>
+      {{ else }}
+        <p class="module-desc">{{ .Summary | plainify }}</p>
+      {{ end }}
+    </a>
+  {{ end }}
+</div>

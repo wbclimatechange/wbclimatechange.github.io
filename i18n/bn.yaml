@@ -1,0 +1,133 @@
+home:
+  other: "হোম"
+
+toc:
+  other: "সূচিপত্র"
+
+readMore:
+  other: "আরও পড়ো"
+
+404title:
+  other: "৪০৪ - পেজটি পাওয়া যায়নি"
+
+404subtitle:
+  other: "তুমি যে পেজটি খুঁজছ সেটি নেই।"
+
+heroTitle:
+  other: "জলবায়ু পরিবর্তন ও তার প্রভাব"
+
+heroSubtitle:
+  other: "স্কুল পড়ুয়াদের জন্য জলবায়ু পরিবর্তন এবং পশ্চিমবঙ্গে তার প্রভাব নিয়ে একটি বিনামূল্যের ভিডিও কোর্স।"
+
+heroIntro:
+  other: "নিজের সুবিধামতো এবং নিজের গতিতে শেখো। জলবায়ু পরিবর্তন কী, কেন হয়, আমাদের জীবনে তার কী প্রভাব পড়ে এবং আমরা সবাই মিলে কী করতে পারি — জেনে নাও।"
+
+homeAttribution:
+  other: "এই কোর্সটি পশ্চিমবঙ্গ স্কুল শিক্ষা বিভাগ ইউনিসেফের টেকনিকাল সহায়তায় তৈরি করেছে।"
+
+footerAttribution:
+  other: "স্কুল শিক্ষা বিভাগ, পশ্চিমবঙ্গ সরকার — ইউনিসেফের টেকনিকাল সহায়তায়"
+
+moduleLabel:
+  other: "মডিউল"
+
+assessmentLabel:
+  other: "মূল্যায়ন"
+
+videosLabel:
+  other: "টি ভিডিও, ১টি অ্যাক্টিভিটি, ১টি কুইজ"
+
+quizCount:
+  other: "১টি কুইজ"
+
+modules:
+  other: "মডিউল"
+
+understandingClimateChange:
+  other: "Understanding Climate Change"
+
+causesOfClimateChange:
+  other: "Causes of Climate Change"
+
+climateImpactsWestBengal:
+  other: "Climate Impacts in West Bengal"
+
+healthAndLivelihoods:
+  other: "Climate Change, Health and Livelihoods"
+
+takingClimateAction:
+  other: "Taking Climate Action"
+
+courseEndQuiz:
+  other: "Course-end Assessment"
+
+# Lesson pages
+activityLabel:
+  other: "অ্যাক্টিভিটি"
+
+quizLabel:
+  other: "কুইজ"
+
+sectionsLabel:
+  other: "বিভাগ"
+
+previous:
+  other: "← আগের"
+
+next:
+  other: "পরের →"
+
+skipToContent:
+  other: "মূল বিষয়ে যাও"
+
+# Quiz and certificate
+quizIntro:
+  other: "এই মূল্যায়নটি ঐচ্ছিক, তবে করার জন্য বিশেষভাবে অনুরোধ করা হচ্ছে। সব প্রশ্নের উত্তর দিয়ে <strong>জমা দাও</strong> বোতামে ক্লিক করো এবং তোমার স্কোর দেখো।"
+
+submit:
+  other: "জমা দাও"
+
+selectAll:
+  other: "সব সঠিক উত্তর বেছে নাও"
+
+congrats:
+  other: "🎉 অভিনন্দন!"
+
+passedMessage:
+  other: "তুমি সফলভাবে মূল্যায়নটি পাস করেছ।"
+
+yourScore:
+  other: "তোমার স্কোর"
+
+retryMessage:
+  other: "মডিউলগুলি আরেকবার দেখে নিয়ে আবার চেষ্টা করো — তুমি প্রায় পৌঁছে গেছ!"
+
+tryAgain:
+  other: "আবার চেষ্টা করো"
+
+certHeading:
+  other: "তোমার কোর্স সমাপ্তির সার্টিফিকেট ডাউনলোড করো"
+
+certWarning:
+  other: "⚠ তোমার নামের বানান ভালো করে মিলিয়ে নাও – সার্টিফিকেটে ঠিক এই নামটিই ছাপা হবে।"
+
+certNameLabel:
+  other: "সার্টিফিকেটে যেভাবে তোমার পুরো নাম দেখাতে চাও, সেভাবে লেখো:"
+
+certNamePlaceholder:
+  other: "যেমন: সন্ধ্যা রায়"
+
+certDownload:
+  other: "সার্টিফিকেট ডাউনলোড করো"
+
+certNameMissing:
+  other: "আগে তোমার নাম লেখো।"
+
+certGenerating:
+  other: "সার্টিফিকেট তৈরি হচ্ছে…"
+
+certError:
+  other: "সার্টিফিকেট তৈরি করা যায়নি। আবার চেষ্টা করো।"
+
+certDone:
+  other: "✓ সার্টিফিকেট ডাউনলোড হয়েছে! কিছুক্ষণের মধ্যে পেজটি রিফ্রেশ হবে…"
